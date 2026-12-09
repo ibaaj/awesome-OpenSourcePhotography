@@ -129,6 +129,7 @@ A list of awesome free open source software & libraries for photography. Also to
 ## 360° Images
 
 - [Open360viewer](https://github.com/TheGreyDiamond/open360viewer) - Open source 360° media viewer.
+- [equirect-check](https://github.com/prewalkco/equirect-check) - Checks that a 360° panorama is a true 2:1 equirectangular image (or 1:1 top-bottom stereo) before you upload it. Runs in the browser, in Node.js and from the command line.
 
 
 ## Alternative Image Viewers
