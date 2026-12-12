@@ -72,6 +72,7 @@ A list of awesome free open source software & libraries for photography. Also to
 - [Timelapse-sony](https://github.com/ThibaudM/timelapse-sony) - Android app for creating timelapse via "Ctrl with Smartphone" mode or connected by NFC.
 - [Remoteyourcam-usb](https://github.com/crazymaik/remoteyourcam-usb) - Control your Canon or Nikon DSLR camera from your Android device through USB.
 - [digiCamControl](https://github.com/dukus/digiCamControl) - DSLR camera remote control open source software.
+- [shutter-count](https://github.com/shenjiayi692-maker/shutter-count) - JavaScript library that reads the shutter count from one original photo (Nikon, Sony, Pentax, Fujifilm, Canon EOS R), with no dependencies.
 
 ## Analogue photography
 
