@@ -112,6 +112,7 @@ A list of awesome free open source software & libraries for photography. Also to
 ## EXIF Editors
 - [ExifTool](http://owl.phy.queensu.ca/~phil/exiftool/) - A program for reading, writing, and manipulating image, audio, and video metadata.
 - [Exiv2](https://github.com/Exiv2/exiv2/)  - Exiv2 is a C++ library and a command-line utility to read, write, delete and modify Exif, IPTC, XMP and ICC image metadata.
+- [camera-shutter-count](https://github.com/zhousodo/camera-shutter-count) - Zero-dependency MIT TypeScript/JS library and CLI for decoding camera shutter counts (Sony, Nikon, Fujifilm, Pentax) and losslessly stripping JPEG GPS & IFD1 thumbnails locally.
 
 ## Photo Downloaders
 
