@@ -38,6 +38,7 @@ A list of awesome free open source software & libraries for photography. Also to
 - [PhotoFlow](https://github.com/aferrero2707/PhotoFlow) - A non-destructive photo retouching program including RAW image development.
 - [ImageMagick](http://www.imagemagick.org/) - A suite of command-line utilities for modifying and working with images.
 - [GraphicsMagick](http://www.graphicsmagick.org/) - GraphicsMagick is usually faster than ImageMagick.
+- [Hand-Me-Down Cameras](https://github.com/mikecerisano/hand-me-down) - Shoot with interactive vintage camera models and reprint saved originals with a different camera look. iPhone and iPad, public TestFlight beta.
 
 ## Camera Firmware Mods 
 
