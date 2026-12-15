@@ -115,6 +115,7 @@ A list of awesome free open source software & libraries for photography. Also to
 
 ## Photo Downloaders
 
+- [BitMatch](https://bitmatchapp.github.io/) - A macOS app that copies camera cards to multiple drives and verifies each backup with SHA-256 by default.
 - [Rapid Photo Downloader](http://www.damonlynch.net/rapid/index.html) - A photo and video downloader for the Linux Desktop.
 
 ## Camera Tetherers
