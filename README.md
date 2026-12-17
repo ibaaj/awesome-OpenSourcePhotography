@@ -136,6 +136,7 @@ A list of awesome free open source software & libraries for photography. Also to
 - [Geeqie](http://geeqie.sourceforge.net/) - An image viewer and image organiser program for Unix-like operating systems.
 - [FEH](http://feh.finalrewind.org/) - An X11 image viewer.
 
+- [AI Kantu (AI全能看图王)](https://github.com/tiyinet/kantu) - Lightweight offline Windows image viewer for photographers: 118 formats including camera RAW (CR2/NEF/ARW/RAF/DNG), PSD/PSB, HEIC, DWG, PDF, CBZ; ~0.2s open, 7.3 MB installed, local OCR for text extraction, GPS metadata stripping, batch resize/convert. Free core features, no ads, no cloud upload.
 ## Useful GIMP Mods or Scripts
 
 - [GIMP Plugin Registry](http://registry.gimp.org/)
