@@ -128,6 +128,7 @@ A list of awesome free open source software & libraries for photography. Also to
 
 ## 360° Images
 
+- [Vidovo](https://github.com/roy-tong/Vidovo) - Open-source AI spatial photography & 360° panoramic video editing CLI that reframes equirectangular footage into editable NLE timelines (CapCut, Premiere Pro, DaVinci Resolve, OpenTimelineIO) and MP4 renders (MIT).
 - [Open360viewer](https://github.com/TheGreyDiamond/open360viewer) - Open source 360° media viewer.
 
 
