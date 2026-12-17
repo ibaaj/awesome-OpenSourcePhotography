@@ -72,6 +72,7 @@ A list of awesome free open source software & libraries for photography. Also to
 - [Timelapse-sony](https://github.com/ThibaudM/timelapse-sony) - Android app for creating timelapse via "Ctrl with Smartphone" mode or connected by NFC.
 - [Remoteyourcam-usb](https://github.com/crazymaik/remoteyourcam-usb) - Control your Canon or Nikon DSLR camera from your Android device through USB.
 - [digiCamControl](https://github.com/dukus/digiCamControl) - DSLR camera remote control open source software.
+- [Recneo](https://recneo.com/photo-frame) - Open-source, client-side browser studio for adding white borders, camera EXIF frames, 35mm film borders, and stripping EXIF metadata locally.
 
 ## Analogue photography
 
