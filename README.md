@@ -163,6 +163,7 @@ A list of awesome free open source software & libraries for photography. Also to
 - [FFmpeg](https://www.ffmpeg.org/) - A complete, cross-platform solution to 
 record, convert and stream audio and video.
 - [Virtualdub](http://www.virtualdub.org/) - A free video tool for basic editing and encoding.
+- [Lapsewerk](https://github.com/t-kramarczyk/lapsewerk) - A macOS app that turns RAW photo series into time-lapse videos, with deflicker, exposure ramps and keyframes.
 
 ### Compositing software
 
