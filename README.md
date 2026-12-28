@@ -98,7 +98,8 @@ A list of awesome free open source software & libraries for photography. Also to
 - [Hugin](http://hugin.sourceforge.net/) - An easy to use cross-platform panoramic imaging toolchain.
 - [Panorama Tools](http://www.panoramatools.com/) - A framework for re-projecting and blending multiple source images into immersive panoramics of many types.
 
-## Photo Organizers
+##Photo Organizers
+-[BharatBox](https://github.com/itspsr/bharatbox)- Self-hosted family photo cloud (beta) that turns a spare laptop into a private Google Photos alternative.
 
 - [Shotwell](http://yorba.org/shotwell/) - A photo manager for GNOME 3.
 - [DigiKam/ShowFoto](http://www.digikam.org/drupal/about?q=about/overview) - Open Source Photo manager for KDE/Gnome desktop.
