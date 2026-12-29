@@ -108,6 +108,7 @@ A list of awesome free open source software & libraries for photography. Also to
 - [Leaf Pic](https://github.com/HoraApps/LeafPic/) - Material-designed android gallery alternative.
 - [A Photo Manager](https://github.com/k3b/APhotoManager/) - Manage local photos on Android: gallery, geotag with photomap, tags, find, sort, view, copy, delete, send,...
 - [PhotoPrism](https://photoprism.org/) - PhotoPrism™ is a server-based application for browsing, organizing and sharing your personal photo collection.
+- [Sift](https://github.com/dashaansinghvi/sift) - A native Mac app for choosing photos and videos before editing, one burst at a time.
 
 ## EXIF Editors
 - [ExifTool](http://owl.phy.queensu.ca/~phil/exiftool/) - A program for reading, writing, and manipulating image, audio, and video metadata.
